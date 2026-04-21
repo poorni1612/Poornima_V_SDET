@@ -14,7 +14,7 @@ I am a software quality professional transitioning back into the tech industry, 
 * **Tools:** Git, Maven, Postman
 
 ### 📫 Let's Connect:
-* **LinkedIn:** [[Add your LinkedIn URL here]](https://www.linkedin.com/in/poornima-v-b8a063155/)
+* **LinkedIn:** (https://www.linkedin.com/in/poornima-v-b8a063155/)
 * **Location:** Greater Austin Area (Open to local and remote roles)
 
 "Quality is not an act, it is a habit." - *Aristotle*
